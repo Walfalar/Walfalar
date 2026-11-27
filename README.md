@@ -62,6 +62,7 @@ var muhammed = new Developer
 
 | Proje | Açıklama | Teknoloji |
 |---|---|---|
+| [OilBottleVisionDemo](https://github.com/Walfalar/OilBottleVisionDemo) | YOLO tabanlı yağ şişesi kalite kontrol demosu: veri hazırlama, eğitim, görüntü/video çıkarımı ve Streamlit arayüzü | Python · YOLO · Streamlit |
 | [Automatic-Recognition-of-Traffic-Light-Counters](https://github.com/Walfalar/Automatic-Recognition-of-Traffic-Light-Counters) | Trafik ışığı sayaçlarının görüntü işleme ile otomatik tanınması | Python · Jupyter |
 | [indoor-navigation](https://github.com/Walfalar/indoor-navigation) | İç mekân navigasyon sistemi | — |
 | [VeriYapilari](https://github.com/Walfalar/VeriYapilari) | Veri Yapıları dersi örnek kodları | C++ |
